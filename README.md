@@ -45,7 +45,7 @@ Aura TV es una app de entretenimiento para **teléfono, tablet y Android TV** qu
 | 🎛️ **Filtros TMDB en español** | Categorías, año/década, calificación, clasificación de edad, duración, estado de series, plataformas, estudio y país. |
 | 🧠 **Recomendador Aura** | Un asistente de 5 pasos con **6,912 combinaciones** que calcula afinidad con nota, votos, género, ambiente, época y compañía. |
 | 📺 **Reproductor Media3** | Controles propios, pantalla completa, selector de pistas, subtítulos SRT/VTT y ajuste de sincronización manual o asistido por frase. |
-| 🔌 **Muchas fuentes, un solo lugar** | Portales integrados, plugins Cloudstream (`.cs3`), motores Kino/QuickJS, addons Stremio/Nuvio y fuentes web personalizadas. |
+| 🧩 **Catálogos y extensiones** | Catálogos de cine y series con filtros TMDB y la posibilidad de añadir addons, plugins o complementos similares. Esos complementos **no son distribuidos por Aura TV**: los aporta y configura cada usuario bajo su propia responsabilidad. |
 | 📱 **Móvil y Android TV** | Barra flotante transparente, navegación cuidada con control remoto, foco TV a color, barra superior que se oculta al bajar. |
 | 🔄 **Actualizaciones integradas** | La app consulta `update.json`, descarga el APK, verifica el SHA-256 y comprueba la firma antes de instalar. |
 
@@ -113,7 +113,16 @@ El mensaje **«el APK no está firmado con la misma llave»** no significa que e
 - **Android:** 7.0 o superior (API 24) · `targetSdk 36`
 - **Tecnología:** Kotlin · Jetpack Compose · Material 3 · Navigation Compose · Media3/ExoPlayer · OkHttp · Coil · TMDB
 - **Motor nativo:** Rust para el análisis HLS
-- **Formatos de fuente:** portales, plugins Cloudstream `.cs3`, addons Stremio/Nuvio, M3U/HTTP y sitios web
+- **Extensibilidad:** el usuario puede añadir sus propios addons o plugins compatibles; estos complementos no forman parte de la app ni son distribuidos por este proyecto.
+
+---
+
+## ⚖️ Aviso legal y responsabilidad
+
+- **Aura TV no distribuye contenido audiovisual:** no aloja, enlaza ni suministra películas, series, canales ni material protegido por derechos de autor.
+- La app ofrece catálogos, filtros y una interfaz de reproducción; **los addons, plugins o complementos similares que el usuario añada no son distribuidos, mantenidos ni respaldados por Aura TV** y son responsabilidad exclusiva de quien los instala y utiliza.
+- El uso de la aplicación y de cualquier complemento es **responsabilidad exclusiva del usuario**. Aura TV no se hace responsable del uso que terceros den a la app ni de las consecuencias derivadas de ese uso.
+- Utiliza la app únicamente con contenido al que tengas derecho de acceso y respeta la legislación vigente de tu país.
 
 ---
 
